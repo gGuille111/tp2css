@@ -1,0 +1,45 @@
+
+html, body { height: 100%; margin: 0; }
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+#bandeau, #piedpage { height: 100px; width: 100%; }
+#bandeau { background: #00CCFF; }
+#piedpage { background: #33FF99; }
+#main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 100px 1fr 150px; 
+  min-height: 0; 
+}
+#contenu { background: #FFCC00; }
+#menu {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+}
+#menuhaut {
+  height: 50%;
+  background: #66CC33;
+}
+#menubas {
+  height: 50%;
+  background: #CC99CC;
+}
+#news { display: flex; align-items: flex-start; justify-content: flex-end; }
+#blocnews {
+  width: 200px;
+  height: 200px;
+  background: #FF3300;
+  margin: 10px; 
+}
+#main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 100px 1fr 150px;
+  background: #FFCC00; 
+}
+#news { background: transparent; } 
+
