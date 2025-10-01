@@ -22,14 +22,12 @@ body {
 #bandeau { background: #00CCFF; }
 #piedpage { background: #33FF99; }
 
-
 #main {
   flex: 1;
   display: grid;
   grid-template-columns: 150px 1fr;
   background: #FFCC00;
 }
-
 
 #menu {
   display: flex;
@@ -49,7 +47,6 @@ body {
 
 #menuhaut { background: #66CC33; }
 #menubas { background: #CC99CC; }
-
 
 #contenu {
   padding: 1rem;
@@ -78,4 +75,8 @@ body {
 .texte-bleu {
   color: blue;
   font-size: 20px;
+}
+.texte-rouge {
+  color: red;
+  font-size: 30px;
 }
