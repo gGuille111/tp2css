@@ -1,6 +1,8 @@
-
-* { box-sizing: border-box; }
-html, body { height: 100%; margin: 0; font-family: sans-serif; }
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: sans-serif;
+}
 
 body {
   min-height: 100vh;
@@ -8,25 +10,72 @@ body {
   flex-direction: column;
 }
 
-
 #bandeau, #piedpage {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100px;         
-  font-size: 1.4rem;
-  font-weight: 700;
+  height: 150px;
+  font-size: 2rem;
+  font-weight: bold;
 }
 
 #bandeau { background: #00CCFF; }
 #piedpage { background: #33FF99; }
 
 
-#contenu {
-  flex: 1;               
+#main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 150px 1fr;
   background: #FFCC00;
+}
+
+
+#menu {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#menuhaut, #menubas {
   display: flex;
   justify-content: center;
   align-items: center;
-  font-weight: 700;
+  height: 50%;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+#menuhaut { background: #66CC33; }
+#menubas { background: #CC99CC; }
+
+
+#contenu {
+  padding: 1rem;
+  text-align: justify;
+  position: relative;
+}
+#blocnews {
+  float: right;
+  width: 180px;
+  height: 180px;
+  background: #FF3300;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  margin: 0 0 1rem 1rem;
+  text-align: center;
+}
+#contenu::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.texte-bleu {
+  color: blue;
+  font-size: 20px;
 }
