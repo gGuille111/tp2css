@@ -53,6 +53,7 @@ body {
   text-align: justify;
   position: relative;
 }
+
 #blocnews {
   float: right;
   width: 180px;
@@ -66,6 +67,7 @@ body {
   margin: 0 0 1rem 1rem;
   text-align: center;
 }
+
 #contenu::after {
   content: "";
   display: block;
@@ -76,7 +78,22 @@ body {
   color: blue;
   font-size: 20px;
 }
+
 .texte-rouge {
   color: red;
   font-size: 30px;
+}
+
+.table-vert td {
+  color: green;
+  font-size: 15px;
+}
+
+.table-bleu td {
+  color: blue;
+  font-size: 15px;
+}
+
+.texte-rouge {
+  color: red;
 }
